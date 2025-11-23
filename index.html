@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyên tố Mg (Magie)</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom right, #d9e4ff, #f7f9ff);
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            background: #ffffff;
+            max-width: 900px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            text-align: center;
+            color: #2457f5;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .symbol-box {
+            font-size: 60px;
+            font-weight: 600;
+            text-align: center;
+            width: 120px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 15px;
+            background: #2457f5;
+            color: white;
+            box-shadow: 0 5px 15px rgba(36,87,245,0.4);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            width: 30%;
+            background: #f0f4ff;
+            font-weight: 600;
+            color: #2457f5;
+        }
+
+        tr:hover {
+            background: #f7faff;
+        }
+
+        .btn-box {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 10px 18px;
+            margin: 8px;
+            border: none;
+            border-radius: 8px;
+            background: #2457f5;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #1a3fb5;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Nguyên tố Mg – Magie (Magnesium)</h1>
+
+    <div class="symbol-box">Mg</div>
+
+    <table>
+        <tr><th>Tên tiếng Việt</th><td>Magie</td></tr>
+        <tr><th>Tên tiếng Anh</th><td>Magnesium</td></tr>
+        <tr><th>Phiên âm</th><td>/mæɡˈniːziəm/</td></tr>
+        <tr><th>Số thứ tự ô</th><td>12</td></tr>
+        <tr><th>Nguyên tử khối</th><td>24.305 u</td></tr>
+        <tr><th>Độ âm điện</th><td>1.31</td></tr>
+        <tr><th>Nhóm</th><td>IIA (Nhóm A)</td></tr>
+        <tr><th>Chu kì</th><td>3</td></tr>
+        <tr><th>Cấu hình electron</th><td>1s² 2s² 2p⁶ 3s²</td></tr>
+        <tr><th>Số oxi hoá</th><td>+2</td></tr>
+        <tr>
+            <th>Tính chất vật lí</th>
+            <td>
+                • Kim loại màu trắng bạc<br>
+                • Nhẹ, dễ uốn & kéo sợi<br>
+                • Nhiệt độ nóng chảy: 650°C<br>
+                • Dẫn điện, dẫn nhiệt tốt
+            </td>
+        </tr>
+
+        <tr>
+            <th>Tính chất hoá học</th>
+            <td>
+                • Tác dụng với nước tạo H₂<br>
+                • Cháy mạnh trong không khí tạo MgO<br>
+                • Phản ứng mạnh với axit
+            </td>
+        </tr>
+
+        <tr>
+            <th>Ứng dụng</th>
+            <td>
+                • Làm hợp kim nhẹ<br>
+                • Chế tạo ô tô, hàng không<br>
+                • Sản xuất thuốc, giấy, pháo sáng<br>
+                • Dùng trong luyện kim
+            </td>
+        </tr>
+
+        <tr>
+            <th>Phương trình phản ứng</th>
+            <td>
+                2Mg + O₂ → 2MgO<br>
+                Mg + 2H₂O → Mg(OH)₂ + H₂<br>
+                Mg + 2HCl → MgCl₂ + H₂
+            </td>
+        </tr>
+    </table>
+
+    <div class="btn-box">
+        <button onclick="speak('Magnesium', 'en-GB')">Phát âm Anh – Anh</button>
+        <button onclick="speak('Magnesium', 'en-US')">Phát âm Anh – Mỹ</button>
+        <button onclick="speak('Magie', 'vi-VN')">Phát âm Tiếng Việt</button>
+    </div>
+</div>
+
+<script>
+function speak(text, lang) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang;
+    speechSynthesis.speak(u);
+}
+</script>
+
+</body>
+</html>
